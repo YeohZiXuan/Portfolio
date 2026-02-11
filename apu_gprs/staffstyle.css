@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #dfefdeff;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: "Funnel Sans", sans-serif;
+}
+
+h1 {
+    font-family: "Patrick Hand SC", sans-serif;
+    font-size: 40px;
+    color: #032d07;
+}
+
+h2 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+h3, h4 {
+    font-size: 15px;
+    color: #000000;
+}
+
+p {
+    font-size: 16px;
+    color: #424242;
+    margin: 20px;
+}
+
+#web_title {
+    margin: 0;
+    font-size: clamp(15px, 3vw, 40px);
+    white-space: nowrap;
+    flex: 1;
+    text-align: center;
+}
+
+
+#profile {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.profile-btn img {
+    width: 50px;
+    height: 50px;
+}
+
+.profile-btn span {
+    font-family: "Funnel Sans", sans-serif;
+}
+
+.history-btn {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.history-btn span {
+    font-family: "Funnel Sans", sans-serif;
+    font-size: 17px;
+    color: #032d07;
+}
+
+.ribbon-btn {
+  border: none;
+  background-color: #7A3951;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-family: "Funnel Sans", sans-serif;
+  font-size: 20px;
+  width: 150px;
+  height: 42px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.ribbon-btn:hover {
+    background-color: #04AA6D;
+    color: white;
+}
+
+#header {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #77B77D;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+#ribbon {
+    background-color: #7A3951;
+    color: white;
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: left;
+    align-items: center;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+.eco-table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    .eco-table th, .eco-table td {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .eco-table th {
+        background: #2e7d32;
+        color: white;
+        text-align: left !important;
+    }
+
+.view-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+}
+
+.table-container {
+    overflow-x: auto;
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .ribbon-btn {
+        width: 120px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .eco-table th, .eco-table td {
+        padding: 8px !important;
+        font-size: 14px;
+        white-space: normal;
+        word-wrap: break-word;
+    }
+
+    .eco-table {
+        width: 100% !important;
+    }
+
+    form {
+        width: 95% !important;
+    }
+
+    #ribbon {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+
+
+
+.popout {
+    display: none;
+    position: absolute;
+    right: 150px;
+    top: 20px;
+
+    background: #7A3951;
+    border: 3px solid #598a5e;
+    border-radius: 15px;
+    padding: 20px;
+    width: 25%;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+
+    z-index: 99999;
+}
+
+@media (max-width: 1282px) {
+    .popout {
+        display: none;
+        position: absolute;
+        
+        width: 90%;    
+        left: 50%;
+        top: 20px;
+        transform: translateX(-50%); 
+        background: #7A3951;
+        border: 3px solid #598a5e;
+        border-radius: 15px;
+
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+
+        z-index: 99999;
+    }
+}
+
+.profile-info {
+    height: 25%;
+    width: 100%;
+    background: none;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    font-family: "Funnel Sans", sans-serif;
+    color: white;
+}
+
+.profile-popout-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.profile-popout-btn button {
+    background-color:#77B77D;
+    padding: 10px;
+    width: 100%;
+    font-family: "Funnel Sans", sans-serif;
+    color: white;
+    margin-bottom: 15px;
+    transition-duration: 0.25s;
+    border: 1px solid transparent;
+    border-radius: 2px;
+}
+
+.profile-popout-btn button:hover {
+    background-color:#032d07;
+    border: 1px solid #a5caa8;
+    cursor: pointer;
+}
+
+.update-profile-popout {
+            display: none;
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #7A3951;
+            border: 3px solid #598a5e;
+            border-radius: 15px;
+            padding: 30px;
+            width: 450px;
+            max-width: 90%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 100000;
+            text-align: left;
+}
+.update-profile-popout h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-family: "Funnel Sans", sans-serif;
+    text-align: center;
+}
+.update-profile-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #9b4865;
+    border-radius: 8px;
+    font-size: 12pt;
+    font-family: "Funnel Sans", sans-serif;
+    background-color: #532637;
+    color: white;
+    box-sizing: border-box;
+}
+.update-profile-form input:focus {
+    outline: 2px solid #77B77D;
+    border: 2px solid #032d07;
+    background-color: #622d40;
+}
+.update-profile-form input::placeholder {
+    color: #cccccc;
+}
+.update-profile-form label {
+    color: white;
+    font-family: "Funnel Sans", sans-serif;
+    margin-bottom: 8px;
+    display: block;
+}
+.update-profile-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+.update-profile-buttons button {
+    padding: 12px 30px;
+    font-family: "Funnel Sans", sans-serif;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition-duration: 0.25s;
+    min-width: 120px;
+    font-size: 14px;
+}
+.update-profile-save {
+    background-color: #77B77D;
+}
+.update-profile-save:hover {
+    background-color: #032d07;
+    border: 1px solid #a5caa8;
+}
+.update-profile-cancel {
+    background-color: #9b4848;
+}
+.update-profile-cancel:hover {
+    background-color: #502525;
+    border: 1px solid #c98a8a;
+}
+.form-divider {
+    background-color: #77B77D;
+    height: 2px;
+    width: 100%;
+    margin: 20px 0;
+}
